@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>IBAR Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="logo-container">
+      <img src="logo.png" alt="IBAR Logo" class="logo-img">
+      <span class="tagline">Professional Training & Certification</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="certificate.html">Certification</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="registration.html">Register</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>     
+
+<!-- DASHBOARD HEADER -->
+<div class="container">
+  <h1>Welcome, Student!</h1>
+  <p>Here’s an overview of your courses and certifications.</p>
+</div>
+
+<!-- DASHBOARD CARDS -->
+<div class="container dashboard-section">
+
+  <!-- Enrolled Courses -->
+  <div class="dashboard-card">
+    <h2>Enrolled Courses</h2>
+    <ul>
+      <li>Office 365 Training – In Progress</li>
+      <li>ISO 9001 Training – Not Started</li>
+    </ul>
+  </div>
+
+  <!-- Completed Certifications -->
+  <div class="dashboard-card">
+    <h2>Completed Certifications</h2>
+    <ul>
+      <li>Office 365 Certified – 12 Dec 2025</li>
+    </ul>
+  </div>
+
+  <!-- Progress Overview -->
+  <div class="dashboard-card">
+    <h2>Progress Overview</h2>
+    <p>Office 365 Training: 60% complete</p>
+    <div class="progress-bar">
+      <div class="progress" style="width: 60%;"></div>
+    </div>
+    <p>ISO 9001 Training: 0% complete</p>
+    <div class="progress-bar">
+      <div class="progress" style="width: 0%;"></div>
+    </div>
+  </div>
+
+</div>
+<button onclick="logout()">Logout</button>
+</body>
+<footer class="footer">
+    <div class="footer-container">
+  
+      <div class="footer-section">
+        <h3>IBAR</h3>
+        <p>
+          IBAR Training & Certification<br>
+          123 Knowledge Avenue,<br>
+          Tech City, Country
+        </p>
+      </div>
+  
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>Email: info@ibartraining.com</p>
+        <p>Phone: +123 456 7890</p>
+      </div>
+  
+      <div class="footer-section">
+        <h3>Careers</h3>
+        <p>
+          Join our team and help shape the future of professional training.
+        </p>
+        <a href="careers.html">View Open Positions</a>
+      </div>
+  
+    </div>
+  
+    <div class="footer-bottom">
+      © 2026 IBAR. All Rights Reserved.
+    </div>
+  </footer>
+</html>

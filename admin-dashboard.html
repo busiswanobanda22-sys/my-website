@@ -1,0 +1,71 @@
+<<!DOCTYPE html>
+<html>
+<head>
+  <title>IBAR Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="logo-container">
+      <img src="logo.png" alt="IBAR Logo" class="logo-img">
+      <span class="tagline">Empowering Skills. Building Careers</span>
+    </div>
+  <ul class="nav-links">
+    <li><a href="admin-dashboard.html" class="active">Dashboard</a></li>
+    <li><a href="admin-courses.html">Courses</a></li>
+    <li><a href="admin-registrations.html">Registrations</a></li>
+    <li><a href="admin-certifications.html">Certifications</a></li>
+    <li><a href="admin-news.html">News / Updates</a></li>
+    <li><a href="#" onclick="logoutAdmin()">Logout</a></li>
+  </ul>
+</nav>
+
+<!-- DASHBOARD CONTENT -->
+<div class="container">
+  <h1>Welcome, Admin!</h1>
+  <p>Use the sections below to manage courses, student registrations, certifications, and news.</p>
+
+  <!-- DASHBOARD CARDS -->
+  <div class="admin-cards">
+
+    <div class="admin-card">
+      <div class="admin-card-icon">📚</div>
+      <h3>Courses</h3>
+      <p>View, add, or edit IBAR courses.</p>
+      <a href="admin-courses.html" class="btn-primary">Manage Courses</a>
+    </div>
+
+    <div class="admin-card">
+      <div class="admin-card-icon">👨‍🎓</div>
+      <h3>Registrations</h3>
+      <p>View student registrations and enrollment status.</p>
+      <a href="admin-registrations.html" class="btn-primary">View Registrations</a>
+    </div>
+
+    <div class="admin-card">
+      <div class="admin-card-icon">🎓</div>
+      <h3>Certifications</h3>
+      <p>Manage certifications issued to students.</p>
+      <a href="admin-certifications.html" class="btn-primary">Manage Certifications</a>
+    </div>
+
+    <div class="admin-card">
+      <div class="admin-card-icon">📰</div>
+      <h3>News / Updates</h3>
+      <p>Add or edit announcements for the homepage.</p>
+      <a href="admin-news.html" class="btn-primary">Manage News</a>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function logoutAdmin() {
+  window.location.href = "admin-login.html";
+}
+</script>
+
+</body>
+</html>

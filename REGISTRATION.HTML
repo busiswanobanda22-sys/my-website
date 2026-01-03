@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>IBAR Course Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<<nav class="navbar">
+    <div class="logo-container">
+      <img src="logo.png" alt="IBAR Logo" class="logo-img">
+      <span class="tagline">Professional Training & Certification</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="certificate.html">Certification</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="registration.html">Register</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>     
+
+<!-- REGISTRATION FORM -->
+<div class="container">
+  <h1>Course Registration</h1>
+  <p>Fill out the form below to register for IBAR training programs.</p>
+
+  <div class="card">
+    <form id="registrationForm" onsubmit="submitRegistration(event)">
+
+      <input type="text" id="fullName" placeholder="Full Name" required><br><br>
+      
+      <input type="email" id="email" placeholder="Email" required><br><br>
+      
+      <input type="tel" id="phone" placeholder="Phone Number" required><br><br>
+      
+      <select id="course" required>
+        <option value="">Select Course</option>
+        <option value="Office 365 Training">Office 365 Training</option>
+        <option value="ISO 9001 Training">ISO 9001 Training</option>
+      </select><br><br>
+      
+      <button type="submit">Register Now</button>
+    </form>
+
+    <p id="successMsg" style="color:green; display:none; margin-top:15px;">
+      ✔ Thank you! Your registration has been received.
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+<footer class="footer">
+    <div class="footer-container">
+  
+      <div class="footer-section">
+        <h3>IBAR</h3>
+        <p>
+          IBAR Training & Certification<br>
+          123 Knowledge Avenue,<br>
+          Tech City, Country
+        </p>
+      </div>
+  
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>Email: info@ibartraining.com</p>
+        <p>Phone: +123 456 7890</p>
+      </div>
+  
+      <div class="footer-section">
+        <h3>Careers</h3>
+        <p>
+          Join our team and help shape the future of professional training.
+        </p>
+        <a href="careers.html">View Open Positions</a>
+      </div>
+  
+    </div>
+  
+    <div class="footer-bottom">
+      © 2026 IBAR. All Rights Reserved.
+    </div>
+  </footer>
+</html>
